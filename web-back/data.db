@@ -1,0 +1,37 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "file_path": "uploads/2.raw",
+      "filename": "2.raw",
+      "file_size": 2147483648,
+      "created_at": "2026-06-24 02:44:11"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "project_id": 1,
+      "tool": "vol2",
+      "plugin": "windows.info",
+      "parameters": "{}",
+      "status": "done",
+      "result": "*** Failed to import volatility.plugins.mimikatz (ImportError: No module named construct)\n          Suggested Profile(s) : Win7SP1x64, Win7SP0x64, Win2008R2SP0x64, Win2008R2SP1x64_24000, Win2008R2SP1x64_23418, Win2008R2SP1x64, Win7SP1x64_24000, Win7SP1x64_23418 (Instantiated with Win2008R2SP1x64)\n                     AS Layer1 : WindowsAMD64PagedMemory (Kernel AS)\n                     AS Layer2 : FileAddressSpace (/home/kali/文件资料/netTools/MemForensics/web-back/uploads/2.raw)\n                      PAE type : No PAE\n                           DTB : 0x187000L\n                          KDBG : 0xf80001c090a0L\n          Number of Processors : 1\n     Image Type (Service Pack) : 1\n                KPCR for CPU 0 : 0xfffff80001c0ad00L\n             KUSER_SHARED_DATA : 0xfffff78000000000L\n           Image date and time : 2025-03-06 17:23:44 UTC+0000\n     Image local date and time : 2025-03-07 01:23:44 +0800\n\nVolatility Foundation Volatility Framework 2.6.1\nINFO    : volatility.debug    : Determining profile based on KDBG search...\n",
+      "error_msg": "",
+      "duration_ms": 129979,
+      "output_dir": "file/1/1782283466826",
+      "created_at": "2026-06-24 02:44:26"
+    }
+  ],
+  "output_files": null,
+  "settings": {
+    "py2_path": "python2",
+    "py3_path": "python3",
+    "symbol_dir": "",
+    "vol2_path": "../volatility/volatility2/vol.py",
+    "vol3_path": "../volatility/volatility3/vol.py"
+  },
+  "next_pid": 2,
+  "next_tid": 2,
+  "next_fid": 1
+}
